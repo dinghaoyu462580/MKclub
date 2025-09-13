@@ -1,0 +1,516 @@
+/* 全局样式 */
+:root {
+    --primary: #9c1148;    /* 暗紫色作为主色调 */
+    --secondary: #2e0b34;  /* 深紫色作为辅助色 */
+    --accent: #f7b500;     /* 金色作为强调色 */
+    --dark: #121212;       /* 深色背景 */
+    --light: #f5f5f5;      /* 浅色文本 */
+    --primary-light: rgba(156, 17, 72, 0.2);
+    --primary-border: rgba(156, 17, 72, 0.3);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom right, var(--dark), var(--secondary));
+    color: var(--light);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    line-height: 1.6;
+}
+
+/* 滚动条样式 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+}
+
+/* 自定义工具类 */
+.text-shadow {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.accent-text {
+    color: var(--accent);
+}
+
+.accent-bold {
+    color: var(--accent);
+    font-weight: bold;
+}
+
+.card-hover {
+    transition: all 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px -5px rgba(156, 17, 72, 0.5);
+}
+
+.service-card-active {
+    border-color: var(--accent);
+    background-color: rgba(247, 181, 0, 0.1);
+}
+
+.view-details {
+    color: var(--light);
+    text-decoration: none;
+}
+
+.view-details:hover {
+    text-decoration: underline;
+}
+
+/* 导航栏样式 */
+nav {
+    background: rgba(18, 18, 18, 0.8);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--primary-border);
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 50;
+}
+
+nav .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 64px;
+}
+
+nav .logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+nav .logo i {
+    color: var(--accent);
+    font-size: 1.5rem;
+}
+
+nav .logo span {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+nav .nav-links {
+    display: flex;
+    gap: 3rem;
+}
+
+nav .nav-links a {
+    color: var(--light);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav .nav-links a:hover,
+nav .nav-links a.active {
+    color: var(--accent);
+}
+
+nav .mobile-menu-btn {
+    display: none;
+    color: var(--light);
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* 通用部分样式 */
+section {
+    padding: 4rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.section-title h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.section-title .divider {
+    width: 6rem;
+    height: 3px;
+    background-color: var(--accent);
+    margin: 0 auto;
+}
+
+/* 英雄区样式 */
+.hero {
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+}
+
+.hero .container {
+    display: flex;
+    flex-direction: column;
+    md:flex-direction: row;
+    align-items: center;
+    gap: 4rem;
+}
+
+.hero .hero-content {
+    flex: 1;
+    text-align: center;
+    md:text-left;
+}
+
+.hero .hero-content h1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero .hero-content p {
+    font-size: 1.25rem;
+    color: #ccc;
+    margin-bottom: 2rem;
+    max-width: 28rem;
+    margin-left: auto;
+    margin-right: auto;
+    md:margin-left: 0;
+}
+
+.hero .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    sm:flex-direction: row;
+    justify-content: center;
+    md:justify-start;
+    gap: 1.5rem;
+}
+
+.hero .hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero .hero-image img {
+    max-width: 100%;
+    border-radius: 1rem;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* 服务卡片样式 */
+.service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: rgba(46, 11, 52, 0.3);
+    backdrop-filter: blur(4px);
+    border: 1px solid var(--primary-border);
+    border-radius: 1rem;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px -10px rgba(156, 17, 72, 0.4);
+}
+
+.service-card .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+}
+
+.service-card .card-header h3 {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+.service-card .card-header .price-tag {
+    background-color: var(--accent);
+    color: var(--dark);
+    font-weight: bold;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.875rem;
+}
+
+.service-card .card-body p {
+    color: #ccc;
+    margin-bottom: 1rem;
+}
+
+.service-card .card-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* 订单表单样式 */
+.order-form-container {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.order-form {
+    background: rgba(18, 18, 18, 0.6);
+    backdrop-filter: blur(8px);
+    border: 1px solid var(--primary-border);
+    border-radius: 1.5rem;
+    padding: 2rem;
+}
+
+.order-form h3 {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin-bottom: 1.5rem;
+}
+
+.order-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.order-form .form-group label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #ccc;
+    margin-bottom: 0.5rem;
+}
+
+.order-form .form-group input,
+.order-form .form-group textarea {
+    width: 100%;
+    background: rgba(46, 11, 52, 0.3);
+    border: 1px solid var(--primary-border);
+    border-radius: 0.5rem;
+    padding: 0.75rem 1rem;
+    color: var(--light);
+    transition: all 0.3s ease;
+}
+
+.order-form .form-group input:focus,
+.order-form .form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px rgba(247, 181, 0, 0.2);
+}
+
+.order-form .form-group textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* 按钮样式 */
+.btn {
+    display: inline-block;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.75rem 2rem;
+    border-radius: 9999px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--accent);
+    color: var(--dark);
+}
+
+.btn-primary:hover {
+    background-color: #e6a500;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px -5px rgba(247, 181, 0, 0.5);
+}
+
+.btn-secondary {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+}
+
+.btn-secondary:hover {
+    background-color: rgba(247, 181, 0, 0.1);
+    transform: translateY(-2px);
+}
+
+.btn-block {
+    display: block;
+    width: 100%;
+}
+
+/* 联系方式样式 */
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.contact-card {
+    width: 120px;
+    height: 120px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: var(--light);
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: scale(1.1);
+}
+
+/* 页脚样式 */
+footer {
+    background-color: var(--dark);
+    border-top: 1px solid var(--primary-border);
+    padding: 2rem 0;
+}
+
+footer .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+footer .footer-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+footer .footer-logo i {
+    color: var(--accent);
+    font-size: 1.5rem;
+}
+
+footer .footer-logo span {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+footer .copyright {
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+footer .social-links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+footer .social-links a {
+    color: #666;
+    font-size: 1.25rem;
+    transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+    color: var(--accent);
+}
+
+/* 返回顶部按钮样式 */
+#back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 3rem;
+    height: 3rem;
+    background-color: var(--primary);
+    color: var(--light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 40;
+    opacity: 0;
+    visibility: hidden;
+}
+
+#back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+#back-to-top:hover {
+    background-color: var(--accent);
+    color: var(--dark);
+    transform: translateY(-5px);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    nav .nav-links {
+        display: none;
+    }
+    
+    nav .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .section-title h2 {
+        font-size: 2rem;
+    }
+    
+    .service-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero .hero-buttons {
+        flex-direction: column;
+    }
+    
+    .section-title h2 {
+        font-size: 1.75rem;
+    }
+}

@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>暗区突围 - 点单系统</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav>
+        <div class="container">
+            <div class="nav-content">
+                <a href="index(1).html" class="logo">
+                    <i class="fa fa-shield mr-2"></i>暗区突围
+                </a>
+                <div class="nav-links">
+                    <a href="index(1).html">首页</a>
+                    <a href="index(1).html#services">服务项目</a>
+                    <a href="order(2).html" class="active">立即下单</a>
+                    <a href="index(1).html#contact">联系方式</a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <i class="fa fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 点单页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h1>选择您需要的<span class="accent">服务</span></h1>
+            <p>我们提供多种服务套餐，满足您的不同需求，安全可靠，专业高效</p>
+        </div>
+    </section>
+
+    <!-- 服务选择和订单信息 -->
+    <section class="order-section">
+        <div class="container">
+            <div class="order-layout">
+                <!-- 服务选择区域 -->
+                <div class="services-container">
+                    <!-- 保底护航 -->
+                    <div class="service-category">
+                        <h2 class="section-title">
+                            <i class="fa fa-coins mr-3"></i>科恩币保底护航
+                        </h2>
+                         
+                        <div class="service-cards">
+                            <!-- 服务项 -->
+                            <div class="service-card" data-service="9元保30w" data-price="9">
+                                <div class="card-header">
+                                    <h3>体验单</h3>
+                                    <span class="price-tag">9元</span>
+                                </div>
+                                <p class="card-description">保底30万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="18.8元保68w" data-price="18.8">
+                                <div class="card-header">
+                                    <h3>进阶套餐</h3>
+                                    <span class="price-tag">18.8元</span>
+                                </div>
+                                <p class="card-description">保底68万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="30.8元保88w" data-price="30.8">
+                                <div class="card-header">
+                                    <h3>精英套餐</h3>
+                                    <span class="price-tag">30.8元</span>
+                                </div>
+                                <p class="card-description">保底88万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="38元保100w" data-price="38">
+                                <div class="card-header">
+                                    <h3>豪华套餐</h3>
+                                    <span class="price-tag">38元</span>
+                                </div>
+                                <p class="card-description">保底100万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="40元保128w" data-price="40">
+                                <div class="card-header">
+                                    <h3>尊享套餐</h3>
+                                    <span class="price-tag">40元</span>
+                                </div>
+                                <p class="card-description">保底128万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="58.8元保168w" data-price="58.8">
+                                <div class="card-header">
+                                    <h3>传奇套餐</h3>
+                                    <span class="price-tag">58.8元</span>
+                                </div>
+                                <p class="card-description">保底168万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="68元保201w" data-price="68">
+                                <div class="card-header">
+                                    <h3>王者套餐</h3>
+                                    <span class="price-tag">68元</span>
+                                </div>
+                                <p class="card-description">保底201万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="110元保248w" data-price="110">
+                                <div class="card-header">
+                                    <h3>大师套餐</h3>
+                                    <span class="price-tag">110元</span>
+                                </div>
+                                <p class="card-description">保底248万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="128元保312w" data-price="128">
+                                <div class="card-header">
+                                    <h3>宗师套餐</h3>
+                                    <span class="price-tag">128元</span>
+                                </div>
+                                <p class="card-description">保底312万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="158元保398w" data-price="158">
+                                <div class="card-header">
+                                    <h3>战神套餐</h3>
+                                    <span class="price-tag">158元</span>
+                                </div>
+                                <p class="card-description">保底398万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="198元保456w" data-price="198">
+                                <div class="card-header">
+                                    <h3>至尊套餐</h3>
+                                    <span class="price-tag">198元</span>
+                                </div>
+                                <p class="card-description">保底456万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="288元保596w" data-price="288">
+                                <div class="card-header">
+                                    <h3>超凡套餐</h3>
+                                    <span class="price-tag">288元</span>
+                                </div>
+                                <p class="card-description">保底596万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="588元保1200w" data-price="588">
+                                <div class="card-header">
+                                    <h3>神豪套餐</h3>
+                                    <span class="price-tag">588元</span>
+                                </div>
+                                <p class="card-description">保底1200万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 特殊服务 -->
+                    <div class="service-category">
+                        <h2 class="section-title">
+                            <i class="fa fa-diamond mr-3"></i>特殊服务
+                        </h2>
+                           
+                        <div class="service-cards">
+                            <div class="service-card" data-service="指定大金（除了机，热，理）：210元" data-price="210">
+                                <div class="card-header">
+                                    <h3>指定大金</h3>
+                                    <span class="price-tag">210元</span>
+                                </div>
+                                <p class="card-description">除了机，热，理</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="指定热模：260元" data-price="260">
+                                <div class="card-header">
+                                    <h3>指定热模</h3>
+                                    <span class="price-tag">260元</span>
+                                </div>
+                                <p class="card-description">保证指定热模</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="钥匙猎人累计10把金钥匙：218元" data-price="218">
+                                <div class="card-header">
+                                    <h3>钥匙猎人</h3>
+                                    <span class="price-tag">218元</span>
+                                </div>
+                                <p class="card-description">累计10把金钥匙</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="大金单 45保95'三护不出大金加30万保底'" data-price="45">
+                                <div class="card-header">
+                                    <h3>大金单</h3>
+                                    <span class="price-tag">45元</span>
+                                </div>
+                                <p class="card-description">45保95，三护不出大金加30万保底</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+
+                            <div class="service-card" data-service="指定小金单 30R保75(三护)'不出加10万'" data-price="30">
+                                <div class="card-header">
+                                    <h3>指定小金单</h3>
+                                    <span class="price-tag">30元</span>
+                                </div>
+                                <p class="card-description">30保75(三护)，不出加10万</p>
+                                <div class="card-footer">
+                                    <i class="fa fa-check-circle check-icon opacity-0 transition-opacity duration-300"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 订单信息和提交 -->
+                <div class="order-summary">
+                    <h2 class="section-title">
+                        <i class="fa fa-shopping-cart mr-2"></i>订单信息
+                    </h2>
+                       
+                    <div class="order-details">
+                        <div class="selected-services-section">
+                            <label>选择的服务</label>
+                            <div id="selected-services" class="min-h-[100px] bg-gray-50 p-4 rounded-lg border border-dashed border-gray-200 transition-all duration-300">
+                                <p class="no-selection text-gray-500 text-center py-4">
+                                    <i class="fa fa-info-circle mr-2"></i>请选择服务
+                                </p>
+                            </div>
+                        </div>
+                           
+                        <div class="total-price-section bg-gradient-to-r from-transparent to-blue-50 p-4 rounded-lg">
+                            <span>总计金额</span>
+                            <span id="total-price" class="accent text-2xl">¥0.00</span>
+                        </div>
+                        
+                        <!-- 付款扫码区域 -->
+                        <div class="payment-qr-section bg-white p-4 rounded-lg border border-gray-200 mt-4">
+                            <h3 class="text-center mb-3">微信扫码付款</h3>
+                            <div class="qr-code-container flex flex-col items-center">
+                                <div id="qrCodeImage" class="qr-code">
+                                    <img src="wechat_pay.jpg" alt="微信支付二维码" width="200" height="200" />
+                                </div>
+                                <p class="qr-code-desc mt-2">请使用微信扫码完成付款</p>
+                                <p class="text-sm text-gray-500 mt-1">付款后请在下方输入付款单号</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="order-form">
+                        <div class="form-group">
+                            <label for="game-id">游戏ID <span class="text-red-500">*</span></label>
+                            <input type="text" id="game-id" placeholder="请输入您的游戏ID">
+                            <div class="error-message mt-1 text-red-500 text-sm hidden"></div>
+                        </div>
+                           
+                        <div class="form-group">
+                            <label for="contact-info">联系方式 <span class="text-red-500">*</span></label>
+                            <input type="text" id="contact-info" placeholder="请输入您的联系方式（微信/QQ）">
+                            <div class="error-message mt-1 text-red-500 text-sm hidden"></div>
+                        </div>
+                           
+                        <div class="form-group">
+                            <label for="notes">备注信息</label>
+                            <textarea id="notes" rows="3" placeholder="如有特殊要求，请在此说明"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="payment-id">付款单号 <span class="text-red-500">*</span></label>
+                            <input type="text" id="payment-id" placeholder="请输入微信付款后的订单号">
+                            <div class="error-message mt-1 text-red-500 text-sm hidden"></div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary">
+                                <i class="fa fa-paper-plane mr-2"></i>提交订单
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 服务优势 -->
+    <section class="advantages">
+        <div class="container">
+            <div class="section-header">
+                <h2>我们的服务优势</h2>
+                <div class="divider"></div>
+            </div>
+             
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa fa-shield"></i>
+                    </div>
+                    <h3>账号安全</h3>
+                    <p>采用专业技术，确保您的账号安全，避免被封禁风险。</p>
+                </div>
+                 
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa fa-clock-o"></i>
+                    </div>
+                    <h3>快速交付</h3>
+                    <p>下单后立即安排，高效完成，让您尽快获得游戏资源。</p>
+                </div>
+                 
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa fa-user-secret"></i>
+                    </div>
+                    <h3>专业团队</h3>
+                    <p>经验丰富的游戏玩家组成的团队，熟悉游戏机制。</p>
+                </div>
+                 
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa fa-headphones"></i>
+                    </div>
+                    <h3>贴心客服</h3>
+                    <p>7x24小时在线客服，随时为您解决问题，提供帮助。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <a href="index(1).html">
+                        <i class="fa fa-shield mr-2"></i>暗区突围
+                    </a>
+                    <p>专业的游戏服务平台</p>
+                </div>
+                <div class="social-links">
+                    <a href="#" class="social-icon">
+                        <i class="fa fa-weibo"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fa fa-wechat"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fa fa-qq"></i>
+                    </a>
+                </div>
+                <div class="copyright">
+                    <p>© 2023 暗区突围点单系统. 保留所有权利.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="back-to-top" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <!-- 服务详情弹窗 HTML 结构 -->
+    <div id="service-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">服务详情</h3>
+                <button id="modal-close" class="modal-close">×</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- 服务详情内容将通过 JavaScript 动态填充 -->
+            </div>
+            <div class="modal-footer">
+                <button id="modal-confirm" class="btn btn-primary">
+                    <i class="fa fa-check mr-1"></i>我知道了
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 微信扫码付款模态框 -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content payment-modal">
+            <div class="modal-header">
+                <h2>微信扫码付款</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="payment-info">
+                    <p><strong>订单号:</strong> <span id="orderIdDisplay">--</span></p>
+                    <p><strong>付款单号:</strong> <span id="paymentIdDisplay">--</span></p>
+                    <p><strong>应付金额:</strong> <span id="paymentAmount" class="amount">¥0.00</span></p>
+                </div>
+
+                <div class="payment-status">
+                    <p><strong>付款状态:</strong> <span id="paymentStatusText" class="status-pending">等待付款...</span></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="checkPaymentBtn" class="btn btn-primary">已完成付款</button>
+                <button id="closePaymentBtn" class="btn btn-secondary">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <style>
+        /* 服务介绍卡片样式和动画优化 */
+        
+        /* 付款扫码区域样式 */
+        .payment-qr-section {
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .payment-qr-section:hover {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+        
+        .qr-code-container {
+            text-align: center;
+        }
+        
+        .qr-code {
+            background-color: white;
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .qr-code:hover {
+            transform: scale(1.02);
+        }
+        
+        .qr-code img {
+            max-width: 100%;
+            height: auto;
+        }
+        
+        .qr-code-desc {
+            font-weight: 500;
+            color: #333;
+            margin: 10px 0;
+        }
+        @media (max-width: 768px) {
+            .order-layout {
+                flex-direction: column;
+            }
+             
+            .services-container,
+            .order-summary {
+                width: 100%;
+            }
+             
+            .service-cards {
+                grid-template-columns: 1fr;
+            }
+             
+            .total-price-section span.accent {
+                font-size: 1.5rem !important;
+            }
+        }
+         
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 10px;
+            }
+             
+            .service-card {
+                padding: 15px;
+            }
+        }
+         
+        /* 表单错误状态样式 */
+        .form-group {
+            position: relative;
+        }
+         
+        .form-group input.error,
+        .form-group textarea.error {
+            border-color: #e53e3e;
+            background-color: #fff5f5;
+        }
+         
+        .error-message {
+            position: absolute;
+            bottom: -20px;
+            left: 0;
+            font-size: 0.75rem;
+            color: #e53e3e;
+        }
+         
+        /* 服务选择动画 */
+        .service-card {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            position: relative;
+        }
+         
+        /* 服务卡片悬停效果优化 */
+        .service-card:hover {
+            transform: translateY(-4px) !important;
+            box-shadow: 0 12px 24px rgba(255, 107, 0, 0.2) !important;
+        }
+         
+        /* 服务详情按钮样式 */
+        .service-detail-btn {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background-color: rgba(255, 107, 0, 0.9);
+            color: white;
+            border: none;
+            border-radius: 15px;
+            padding: 4px 12px;
+            font-size: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0;
+            z-index: 1;
+        }
+         
+        .service-card:hover .service-detail-btn {
+            opacity: 1;
+        }
+         
+        .service-detail-btn:hover {
+            background-color: rgba(255, 107, 0, 1);
+            transform: scale(1.05);
+        }
+         
+        /* 模态框样式 */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding-top: 60px;
+        }
+        
+        .modal-content {
+            background-color: #fff;
+            margin: 5% auto;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 600px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .payment-modal {
+            max-width: 400px;
+            text-align: center;
+        }
+        
+        .modal-header {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .modal-header h2 {
+            margin: 0;
+            color: #333;
+        }
+        
+        .modal-body {
+            padding: 20px 0;
+        }
+        
+        .modal-footer {
+            padding: 10px 0;
+            border-top: 1px solid #eee;
+            text-align: right;
+        }
+        
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .close:hover,
+        .close:focus {
+            color: #000;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        /* 付款相关样式 */
+        .payment-info {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 6px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+        
+        .payment-info p {
+            margin: 8px 0;
+            color: #333;
+        }
+        
+        .amount {
+            font-size: 18px;
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .qr-code-container {
+            margin: 20px 0;
+        }
+        
+        .qr-code {
+            background-color: white;
+            padding: 10px;
+            border: 1px solid #ddd;
+            display: inline-block;
+            border-radius: 6px;
+        }
+        
+        .qr-code img {
+            width: 200px;
+            height: 200px;
+        }
+        
+        .qr-code-desc {
+            margin-top: 10px;
+            color: #666;
+        }
+        
+        .payment-status {
+            margin-top: 15px;
+            padding: 10px;
+            background-color: #f8f9fa;
+            border-radius: 6px;
+        }
+        
+        .status-pending {
+            color: #f39c12;
+        }
+        
+        .status-completed {
+            color: #27ae60;
+        }
+        
+        .status-processing {
+            color: #3498db;
+        }
+        
+        /* 服务详情弹窗样式 */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(0, 0, 0, 0.7);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+          
+        .modal-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+          
+        .modal-overlay .modal-content {
+            background-color: white;
+            border-radius: 12px;
+            padding: 24px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+            transform: scale(0.9);
+            opacity: 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+        }
+          
+        .modal-overlay.active .modal-content {
+            transform: scale(1);
+            opacity: 1;
+        }
+         
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 16px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid #eee;
+        }
+         
+        .modal-header h3 {
+            margin: 0;
+            color: #333;
+            font-size: 20px;
+        }
+         
+        .modal-close {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+            padding: 0;
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            transition: all 0.2s ease;
+        }
+         
+        .modal-close:hover {
+            background-color: #f5f5f5;
+            color: #333;
+        }
+         
+        .modal-body {
+            color: #666;
+            line-height: 1.6;
+        }
+         
+        .modal-footer {
+            margin-top: 24px;
+            padding-top: 16px;
+            border-top: 1px solid #eee;
+            text-align: right;
+        }
+         
+        .modal-footer .btn {
+            padding: 8px 20px;
+            border-radius: 6px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s ease;
+        }
+         
+        .modal-footer .btn-primary {
+            background-color: #ff6b00;
+            color: white;
+        }
+         
+        .modal-footer .btn-primary:hover {
+            background-color: #e55d00;
+        }
+         
+        /* 订单成功提示动画 */
+        @keyframes successPulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+         
+        .success-animation {
+            animation: successPulse 0.5s ease-in-out;
+        }
+    </style>
+
+    <script>
+        // 返回顶部功能
+        const backToTopButton = document.getElementById('back-to-top');
+         
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTopButton.classList.remove('opacity-0', 'invisible');
+                backToTopButton.classList.add('opacity-100', 'visible');
+            } else {
+                backToTopButton.classList.remove('opacity-100', 'visible');
+                backToTopButton.classList.add('opacity-0', 'invisible');
+            }
+        });
+         
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+         
+        // 服务选择功能
+        const serviceCards = document.querySelectorAll('.service-card');
+        const selectedServicesContainer = document.getElementById('selected-services');
+        const totalPriceElement = document.getElementById('total-price');
+        const orderForm = document.getElementById('order-form');
+         
+        let selectedServices = [];
+        let totalPrice = 0;
+        
+        // 服务详情弹窗相关变量
+        const modalOverlay = document.getElementById('service-modal');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+        const modalClose = document.getElementById('modal-close');
+        const modalConfirm = document.getElementById('modal-confirm');
+         
+        // 服务详情数据
+        const serviceDetails = {
+            '体验单': '体验单专为新客户设计，提供基础的游戏资源保障服务，保底30万游戏币，让您体验我们的专业服务。',
+            '进阶套餐': '进阶套餐适合初次尝试的玩家，提供68万游戏币保底，性价比高，让您在游戏中获得更好的体验。',
+            '精英套餐': '精英套餐提供88万游戏币保底，适合有一定游戏经验的玩家，能满足基本游戏需求。',
+            '豪华套餐': '豪华套餐是我们的热门选择，提供100万游戏币保底，服务质量和效率都有保障，满足大多数玩家的需求。',
+            '尊享套餐': '尊享套餐提供128万游戏币保底，享受更高质量的服务，让您的游戏体验更加顺畅。',
+            '传奇套餐': '传奇套餐提供168万游戏币保底，由经验丰富的团队提供服务，确保效率和质量。',
+            '王者套餐': '王者套餐提供201万游戏币保底，享受优先处理和专业团队服务，适合游戏爱好者。',
+            '大师套餐': '大师套餐提供248万游戏币保底，享受VIP级别的专业服务，确保高效完成任务。',
+            '宗师套餐': '宗师套餐提供312万游戏币保底，由资深专业人员提供服务，享受快速交付和优质体验。',
+            '战神套餐': '战神套餐提供398万游戏币保底，享受顶级服务待遇，优先处理，确保客户满意度。',
+            '至尊套餐': '至尊套餐提供456万游戏币保底，享受专属服务通道，资深团队24小时内完成任务。',
+            '超凡套餐': '超凡套餐提供596万游戏币保底，享受专属服务通道，资深团队24小时内完成任务。',
+            '神豪套餐': '神豪套餐是我们的顶级服务，提供1200万游戏币保底，享受VIP级别的专属服务，24小时内完成，提供额外的游戏资源和支持。',
+            '指定大金': '指定大金服务可指定除机械、热成像和理智三种类型以外的大金物品，专业团队确保完成指定任务。',
+            '指定热模': '指定热模服务提供保证获得指定的热成像模块，由专业团队操作，确保完成任务目标。',
+            '钥匙猎人': '钥匙猎人服务提供累计获得10把金钥匙的保障，专业团队寻找最佳获取途径，确保高效完成任务。',
+            '大金单': '大金单服务提供45元保95万游戏币，如三次护卫任务都未出大金，则额外增加30万保底金额。',
+            '指定小金单': '指定小金单服务提供30元保75万游戏币（三次护卫任务），如未完成目标则额外增加10万保底金额。'
+        };
+         
+        // 为所有服务卡片添加详情按钮和点击事件
+        serviceCards.forEach(card => {
+            // 创建详情按钮
+            const detailBtn = document.createElement('button');
+            detailBtn.className = 'service-detail-btn';
+            detailBtn.innerHTML = '<i class="fa fa-info-circle mr-1"></i>详情';
+            detailBtn.addEventListener('click', (e) => {
+                e.stopPropagation(); // 阻止事件冒泡，避免触发服务选择
+                const serviceName = card.querySelector('h3').textContent;
+                openServiceModal(serviceName);
+            });
+             
+            // 添加到卡片中
+            const cardFooter = card.querySelector('.card-footer');
+            if (cardFooter) {
+                cardFooter.appendChild(detailBtn);
+            } else {
+                card.appendChild(detailBtn);
+            }
+             
+            // 添加悬停效果
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-2px)';
+                card.style.boxShadow = '0 4px 12px rgba(255, 107, 0, 0.15)';
+            });
+             
+            card.addEventListener('mouseleave', () => {
+                if (!card.classList.contains('service-card-active')) {
+                    card.style.transform = 'translateY(0)';
+                    card.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+                }
+            });
+             
+            card.addEventListener('click', () => {
+                const serviceName = card.getAttribute('data-service');
+                const servicePrice = parseFloat(card.getAttribute('data-price'));
+                const serviceId = serviceName.replace(/\s+/g, '-').toLowerCase();
+                 
+                // 检查服务是否已选择
+                const isSelected = selectedServices.some(service => service.id === serviceId);
+                 
+                if (isSelected) {
+                    // 取消选择
+                    selectedServices = selectedServices.filter(service => service.id !== serviceId);
+                    card.classList.remove('service-card-active');
+                    card.querySelector('i.fa-check-circle').classList.add('opacity-0');
+                    totalPrice -= servicePrice;
+                     
+                    // 取消选择动画
+                    card.style.transform = 'translateY(0)';
+                    card.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+                } else {
+                    // 选择服务
+                    selectedServices.push({
+                        id: serviceId,
+                        name: serviceName,
+                        price: servicePrice
+                    });
+                    card.classList.add('service-card-active');
+                    card.querySelector('i.fa-check-circle').classList.remove('opacity-0');
+                    totalPrice += servicePrice;
+                     
+                    // 选择动画
+                    card.style.transform = 'translateY(-2px)';
+                    card.style.boxShadow = '0 8px 16px rgba(255, 107, 0, 0.25)';
+                }
+                 
+                // 更新选中的服务和总价
+                updateSelectedServices();
+                updateTotalPrice();
+                 
+                // 添加总价变化动画
+                totalPriceElement.style.transform = 'scale(1.1)';
+                setTimeout(() => {
+                    totalPriceElement.style.transform = 'scale(1)';
+                }, 200);
+            });
+        });
+         
+        // 更新选中的服务
+        function updateSelectedServices() {
+            if (selectedServices.length === 0) {
+                selectedServicesContainer.innerHTML = '<p class="text-gray-400 text-center italic">请选择服务</p>';
+                return;
+            }
+             
+            selectedServicesContainer.innerHTML = '';
+             
+            selectedServices.forEach(service => {
+                const serviceElement = document.createElement('div');
+                serviceElement.className = 'flex justify-between items-center mb-2 last:mb-0';
+                serviceElement.innerHTML = `
+                    <span class="text-sm">${service.name}</span>
+                    <span class="text-sm font-bold text-accent">¥${service.price.toFixed(2)}</span>
+                `;
+                selectedServicesContainer.appendChild(serviceElement);
+            });
+        }
+         
+        // 更新总价
+        function updateTotalPrice() {
+            totalPriceElement.textContent = `¥${totalPrice.toFixed(2)}`;
+        }
+         
+        // 添加表单验证样式
+        const gameIdInput = document.getElementById('game-id');
+        const contactInfoInput = document.getElementById('contact-info');
+        const paymentIdInput = document.getElementById('payment-id');
+        
+        // 添加付款单号输入验证事件
+        paymentIdInput.addEventListener('input', () => clearValidationError(paymentIdInput));
+         
+        function showValidationError(input, message) {
+            input.classList.add('error');
+            const errorElement = input.nextElementSibling;
+            if (errorElement && errorElement.classList.contains('error-message')) {
+                errorElement.textContent = message;
+            } else {
+                const newErrorElement = document.createElement('div');
+                newErrorElement.className = 'error-message';
+                newErrorElement.textContent = message;
+                input.parentNode.insertBefore(newErrorElement, input.nextSibling);
+            }
+        }
+         
+        function clearValidationError(input) {
+            input.classList.remove('error');
+            const errorElement = input.nextElementSibling;
+            if (errorElement && errorElement.classList.contains('error-message')) {
+                errorElement.remove();
+            }
+        }
+         
+        // 添加输入验证事件
+        gameIdInput.addEventListener('input', () => clearValidationError(gameIdInput));
+        contactInfoInput.addEventListener('input', () => clearValidationError(contactInfoInput));
+         
+        // 打开服务详情弹窗
+        function openServiceModal(serviceName) {
+            modalTitle.textContent = `${serviceName} 详情`;
+            const detail = serviceDetails[serviceName] || '该服务暂无详细描述。';
+            modalBody.textContent = detail;
+            modalOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; // 禁止背景滚动
+        }
+         
+        // 关闭服务详情弹窗
+        function closeServiceModal() {
+            modalOverlay.classList.remove('active');
+            document.body.style.overflow = ''; // 恢复背景滚动
+        }
+          
+        // 绑定弹窗关闭事件
+        modalClose.addEventListener('click', closeServiceModal);
+        modalConfirm.addEventListener('click', closeServiceModal);
+        modalOverlay.addEventListener('click', (e) => {
+            if (e.target === modalOverlay) {
+                closeServiceModal();
+            }
+        });
+          
+        // 支持 ESC 键关闭弹窗
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modalOverlay.classList.contains('active')) {
+                closeServiceModal();
+            }
+        });
+        
+        // 付款模态框功能
+        const paymentModal = document.getElementById('paymentModal');
+        const closePaymentModal = paymentModal.querySelector('.close');
+        const closePaymentBtn = document.getElementById('closePaymentBtn');
+        
+        // 关闭按钮事件
+        closePaymentModal.addEventListener('click', function() {
+            paymentModal.style.display = 'none';
+        });
+        
+        closePaymentBtn.addEventListener('click', function() {
+            paymentModal.style.display = 'none';
+        });
+        
+        // 点击模态框外部关闭
+        window.addEventListener('click', function(event) {
+            if (event.target === paymentModal) {
+                paymentModal.style.display = 'none';
+            }
+        });
+        
+        // 已完成付款按钮事件
+        document.getElementById('checkPaymentBtn').addEventListener('click', function() {
+            const paymentStatusText = document.getElementById('paymentStatusText');
+            paymentStatusText.textContent = '付款成功';
+            paymentStatusText.className = 'status-completed';
+            
+            alert('付款成功，订单已确认！');
+            
+            // 重置表单
+            document.getElementById('order-form').reset();
+            selectedServices = [];
+            totalPrice = 0;
+            updateSelectedServices();
+            updateTotalPrice();
+            
+            // 重置所有服务卡片的选中状态
+            serviceCards.forEach(card => {
+                card.classList.remove('service-card-active');
+                card.querySelector('i.fa-check-circle').classList.add('opacity-0');
+                card.style.transform = 'translateY(0)';
+                card.style.boxShadow = '0 2px 8px rgba(0, 0, 0, 0.1)';
+            });
+            
+            paymentModal.style.display = 'none';
+        });
+         
+        // 获取提交按钮
+        const submitButton = orderForm.querySelector('button[type="submit"]');
+        const originalButtonText = submitButton.innerHTML;
+         
+        // 表单提交事件
+        orderForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+             
+            const gameId = gameIdInput.value.trim();
+            const contactInfo = contactInfoInput.value.trim();
+            const notes = document.getElementById('notes').value.trim();
+             
+            // 验证表单
+            let isValid = true;
+              
+            if (selectedServices.length === 0) {
+                alert('请至少选择一项服务');
+                isValid = false;
+            }
+              
+            if (!gameId) {
+                showValidationError(gameIdInput, '请输入游戏ID');
+                isValid = false;
+            } else if (gameId.length < 3) {
+                showValidationError(gameIdInput, '游戏ID至少需要3个字符');
+                isValid = false;
+            }
+              
+            if (!contactInfo) {
+                showValidationError(contactInfoInput, '请输入联系方式');
+                isValid = false;
+            } else if (contactInfo.length < 5) {
+                showValidationError(contactInfoInput, '联系方式至少需要5个字符');
+                isValid = false;
+            }
+            
+            const paymentId = paymentIdInput.value.trim();
+            if (!paymentId) {
+                showValidationError(paymentIdInput, '请输入付款单号');
+                isValid = false;
+            } else if (paymentId.length < 10) {
+                showValidationError(paymentIdInput, '付款单号格式不正确，请检查后输入');
+                isValid = false;
+            }
+             
+            if (!isValid) {
+                return;
+            }
+             
+            // 构建订单数据
+            const orderData = {
+                services: selectedServices,
+                totalPrice: totalPrice,
+                gameId: gameId,
+                contactInfo: contactInfo,
+                notes: notes,
+                paymentId: paymentIdInput.value.trim(),
+                orderTime: new Date().toLocaleString('zh-CN')
+            };
+             
+            // 禁用提交按钮，防止重复提交
+            submitButton.disabled = true;
+            submitButton.innerHTML = '<i class="fa fa-spinner fa-spin mr-2"></i>提交中...';
+             
+            // 发送订单数据到服务器 - 添加超时处理
+            const controller = new AbortController();
+            const timeoutId = setTimeout(() => controller.abort(), 10000); // 10秒超时
+            
+            fetch('http://localhost:8888/api/orders', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(orderData),
+                signal: controller.signal
+            })
+            .then(response => {
+                clearTimeout(timeoutId);
+                // 恢复按钮状态
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButtonText;
+                 
+                if (!response.ok) {
+                    if (response.status === 500) {
+                        throw new Error('服务器错误，请稍后重试');
+                    } else if (response.status === 400) {
+                        throw new Error('订单信息有误，请检查后重试');
+                    } else if (response.status === 429) {
+                        throw new Error('请求过于频繁，请稍后再试');
+                    } else {
+                        throw new Error('提交订单失败');
+                    }
+                }
+                return response.json();
+            })
+            .then(data => {
+                    // 显示付款模态框
+                    document.getElementById('orderIdDisplay').textContent = data.orderId;
+                    document.getElementById('paymentIdDisplay').textContent = paymentIdInput.value.trim();
+                    document.getElementById('paymentAmount').textContent = '¥' + totalPrice.toFixed(2);
+                    document.getElementById('paymentModal').style.display = 'block';
+                })
+            .catch(error => {
+                clearTimeout(timeoutId);
+                // 恢复按钮状态
+                submitButton.disabled = false;
+                submitButton.innerHTML = originalButtonText;
+                 
+                console.error('提交订单失败:', error);
+                
+                // 根据不同类型的错误显示不同的提示
+                if (error.name === 'AbortError') {
+                    alert('网络请求超时，请检查网络连接后重试');
+                } else if (!navigator.onLine) {
+                    alert('网络连接已断开，请检查网络连接后重试');
+                } else {
+                    alert(error.message || '提交订单失败，请稍后重试。如果问题持续存在，请联系客服。');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
